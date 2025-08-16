@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,100..1000&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <form action="https://formspree.io/f/xjkozqbe" method="POST">
+        <h1>Contact Form 📝</h1>
+        <label for="name">First Name</label>
+        <input type="text" name="name" placeholder="ex: John" autocomplete="off" required>
+        <label for="last-name">Last Name</label>
+        <input type="text" name="last-name" placeholder="ex: Doe" autocomplete="off" required>
+        <label for="email">Email Address</label>
+        <input type="email" name="email" placeholder="ex: johndoe@example.com" autocomplete="off" required>
+        <label for="subject">Subject</label>
+        <input type="text" name="subject" placeholder="Topic" autocomplete="off" required>
+        <label for="message">Message</label>
+        <textarea rows="5" cols="60" name="message" placeholder="Enter Your Text" autocomplete="off" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

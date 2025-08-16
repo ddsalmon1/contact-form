@@ -1,0 +1,90 @@
+*{
+    background-color: #000000;
+}
+
+h1 {
+    color: white;
+    padding-top: 0.1em;
+    text-align: center;
+    font-size: 4em; 
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+label {
+    display: block;
+    margin-left: 12%;
+    color: white;
+    font-size: 1.2em;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+input {
+    background-color: white;
+    width: 70%;
+    margin-left: 12%;
+    font-size: 1.4em;
+    padding: 8px 4px;
+    border-radius: 0.5em;
+    border-color: black;
+    margin-bottom: 2em;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 200;
+    font-style: normal;
+}
+
+textArea {
+    background-color: white;
+    width: 70%;
+    margin-left: 12%;
+    font-size: 1.5em;
+    padding: 1px 1px;
+    border-radius: 0.5em;
+    border-color: black;
+    margin-bottom: 2em;
+    font-family: "DM Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* How it looks when focused */
+input:focus-within {
+    outline: none;
+    border-color:#5bd183;
+    border-width: 0.1em; 
+}
+
+
+textarea:focus-within {
+    outline: none;
+    border-color: #7ece73;
+    border-width: 0.1em;
+}
+
+button {
+    background-color: #5bd183;
+    border-radius: 1em;
+    border-color: black;
+    font-size: 1.5em;
+    padding: 0.5em 1em;
+    text-align: center;
+    display: flex;
+    margin: auto;
+}
+
+button:hover {
+    opacity: 80%;
+    cursor: pointer;
+}
+
+input::placeholder,
+textarea::placeholder {
+  padding-left: 0.1em; /* or try 2em for more space */
+}
